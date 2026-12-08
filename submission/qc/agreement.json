@@ -1,5 +1,5 @@
 {
-  "reference": "work/c12_after",
+  "reference": "work/final_after",
   "prediction": "work/overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
